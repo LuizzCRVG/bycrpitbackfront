@@ -1,0 +1,84 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* FUNDO */
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  height: 100vh;
+}
+
+/* CONTAINER CENTRAL */
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 320px;
+  margin: 100px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* TÍTULO */
+.container h2 {
+  text-align: center;
+  color: #333;
+}
+
+/* INPUTS */
+.container input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.container input:focus {
+  border-color: #2a5298;
+  outline: none;
+}
+
+/* BOTÃO */
+.container button {
+  padding: 10px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.container button:hover {
+  background: #1e3c72;
+}
+
+/* LINK */
+.link {
+  text-align: center;
+  color: #2a5298;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* ADMIN */
+.admin {
+  color: white;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.admin h1 {
+  font-size: 28px;
+}
